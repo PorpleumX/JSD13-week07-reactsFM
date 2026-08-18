@@ -9,6 +9,13 @@ export default function Section() {
           <img src={meowMeow}/>
           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKAJOBch0PXgm7grPHjDyPNuuy2o7-akMCIbNnnTZBPw&s=10"/>
           <img src="rov.png"/>
+          <img src={meowMeow}/>
+          <img src={meowMeow}/>
+          <img src={meowMeow}/>
+          <img src={meowMeow}/>
+          <img src={meowMeow}/>
+          <img src={meowMeow}/>
+          
         </div>
       </ul>
     </section>
